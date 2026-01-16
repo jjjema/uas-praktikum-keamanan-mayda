@@ -1,0 +1,1 @@
+INI DATA RAHASIA! Selamat, kamu berhasil melakukan serangan LFI.
